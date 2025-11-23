@@ -14,6 +14,18 @@ Easy, fast, and cheap LLM serving for everyone
 | <a href="https://docs.vllm.ai"><b>Documentation</b></a> | <a href="https://blog.vllm.ai/"><b>Blog</b></a> | <a href="https://arxiv.org/abs/2309.06180"><b>Paper</b></a> | <a href="https://x.com/vllm_project"><b>Twitter/X</b></a> | <a href="https://discuss.vllm.ai"><b>User Forum</b></a> | <a href="https://slack.vllm.ai"><b>Developer Slack</b></a> |
 </p>
 
+<p align="center">
+📖 <b>Languages:</b> <a href="README.md">English</a> | <a href="README.es.md">Español</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/vllm-project/vllm/actions"><img src="https://github.com/vllm-project/vllm/actions/workflows/build.yml/badge.svg" alt="Build Status"></a>
+<a href="https://pypi.org/project/vllm/"><img src="https://img.shields.io/pypi/v/vllm.svg" alt="PyPI Version"></a>
+<a href="https://pypi.org/project/vllm/"><img src="https://img.shields.io/pypi/pyversions/vllm.svg" alt="Python Versions"></a>
+<a href="https://github.com/vllm-project/vllm/blob/main/LICENSE"><img src="https://img.shields.io/github/license/vllm-project/vllm.svg" alt="License"></a>
+<a href="https://slack.vllm.ai"><img src="https://img.shields.io/badge/Slack-vLLM-blueviolet?logo=slack" alt="Slack"></a>
+</p>
+
 ---
 Join us at the [PyTorch Conference, October 22-23](https://events.linuxfoundation.org/pytorch-conference/) and [Ray Summit, November 3-5](https://www.anyscale.com/ray-summit/2025) in San Francisco for our latest updates on vLLM and to meet the vLLM team! Register now for the largest vLLM community events of the year!
 
@@ -109,8 +121,9 @@ pip install vllm
 Visit our [documentation](https://docs.vllm.ai/en/latest/) to learn more.
 
 - [Installation](https://docs.vllm.ai/en/latest/getting_started/installation.html)
-- [Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html)
+- [Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html) | [Quick Start Guide](docs/QUICKSTART.md)
 - [List of Supported Models](https://docs.vllm.ai/en/latest/models/supported_models.html)
+- [Troubleshooting Guide](docs/TROUBLESHOOTING.md) - Solve common issues quickly
 
 ## Contributing
 
